@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: interview-test
+  mongodb:
+    database: interview-test
+    uri: mongodb://localhost:27017/interview-test
+
